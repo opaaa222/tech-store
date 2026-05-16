@@ -1,0 +1,5 @@
+.cart-container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.cart-container h2 { margin-bottom: 20px; color: #1a1a2e; }
+.cart-item { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid #eee; }
+.cart-summary { margin-top: 30px; display: flex; justify-content: space-between; align-items: center; }
+.checkout-btn { background: #e94560; color: white; padding: 12px 30px; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }

@@ -1,0 +1,19 @@
+<div class="cart-container">
+  <h2>შენი კალათა</h2>
+  @if (items.length === 0) {
+    <p class="empty">კალათა ცარიელია</p>
+  } @else {
+    <div class="cart-list">
+      @for (item of items; track $index) {
+        <div class="cart-item">
+          <span>{{ item.name }}</span>
+          <span>{{ item.price }} ₾</span>
+        </div>
+      }
+    </div>
+    <div class="cart-summary">
+      <h3>ჯამი: {{ total }} ₾</h3>
+      <button class="checkout-btn" (click)="checkout()">ყიდვა</button>
+    </div>
+  }
+</div>

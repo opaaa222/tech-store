@@ -1,0 +1,26 @@
+<div class="store-container">
+  <h2>ტექნიკის მაღაზია</h2>
+  
+  <div class="product-grid">
+    @for (product of products; track product.id) {
+      <div class="product-card">
+        <h3>{{ product.name }}</h3>
+        <p>კატეგორია: {{ product.category }}</p>
+        <p>მახასიათებლები: {{ product.specs }}</p>
+        <h4>ფასი: {{ product.price }} ₾</h4>
+        <button (click)="addToCart(product)">კალათაში დამატება</button>
+      </div>
+    }
+  </div>
+  
+  @if (cart.length > 0) {
+    <div class="cart-section">
+      <h3>კალათა ({{ cart.length }})</h3>
+      <ul>
+        @for (item of cart; track $index) {
+          <li>{{ item.name }} - {{ item.price }} ₾</li>
+        }
+      </ul>
+    </div>
+  }
+</div>

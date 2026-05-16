@@ -1,0 +1,9 @@
+<div class="auth-container">
+  <div class="auth-box">
+    <h2>რეგისტრაცია</h2>
+    <input type="text" [(ngModel)]="username" placeholder="მომხმარებლის სახელი">
+    <input type="password" [(ngModel)]="passcode" placeholder="პასკოდი (Passcode)">
+    <button (click)="onRegister()">დამატება</button>
+    <a routerLink="/login">უკვე გაქვს ექაუნთი? შესვლა</a>
+  </div>
+</div>

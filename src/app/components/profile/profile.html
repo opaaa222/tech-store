@@ -1,0 +1,14 @@
+<div class="profile-container">
+  <div class="profile-card">
+    @if (user.avatar) {
+      <img [src]="user.avatar" alt="Profile Picture" class="avatar">
+    } @else {
+      <div class="avatar-placeholder">?</div>
+    }
+    <h2>{{ user.username }}</h2>
+    <div class="upload-section">
+      <input type="text" [(ngModel)]="avatarUrl" placeholder="სურათის URL ბმული">
+      <button (click)="saveAvatar()">სურათის დაყენება</button>
+    </div>
+  </div>
+</div>

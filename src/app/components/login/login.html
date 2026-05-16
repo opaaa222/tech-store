@@ -1,0 +1,11 @@
+<div class="auth-container">
+  <div class="auth-box">
+    <h2>სისტემაში შესვლა</h2>
+    <input type="password" [(ngModel)]="passcode" placeholder="შეიყვანეთ პასკოდი">
+    @if (error) {
+      <p class="error">არასწორი პასკოდი</p>
+    }
+    <button (click)="onLogin()">შესვლა</button>
+    <a routerLink="/register">რეგისტრაცია</a>
+  </div>
+</div>

@@ -1,1 +1,9 @@
-/* You can add global styles to this file, and also import other style files */
+/* You can add global styles to this file, and also import other style files */* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #f4f6f8; color: #333; }
+.navbar { background: #1a1a2e; color: white; display: flex; justify-content: space-between; padding: 15px 30px; align-items: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.navbar .logo { font-size: 24px; font-weight: bold; letter-spacing: 2px; }
+.navbar .nav-links { display: flex; gap: 20px; align-items: center; }
+.navbar .nav-links a { color: white; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+.navbar .nav-links a:hover { color: #e94560; }
+.navbar .nav-links .logout-btn { background: #e94560; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer; }
+.main-content { padding: 30px; max-width: 1200px; margin: 0 auto; }
